@@ -4,6 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import CTAButtons from '../components/CTAButtons';
 import { breadcrumbSchema } from '../lib/jsonld';
 import LogoWall from "@/components/LogoWall";
+import LogoImage from '../../assets/logo.png'
 const About = () => {
   const breadcrumbItems = [
     { name: 'Home', url: '/' },
@@ -54,15 +55,19 @@ const About = () => {
               </div>
               <div className="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 h-80 flex items-center justify-center">
                 <div className="text-center">
-                  <div className="w-24 h-24 bg-brand-gradient rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">
-                    TM
+                  <div className="w-auto h-auto mb-4">
+                    <img
+                      src={LogoImage}
+                      alt="Trend Makers Logo"
+                     className="w-full h-full"
+                    />
                   </div>
                   <p className="text-brand-text font-semibold">Since 2022</p>
                 </div>
               </div>
             </div>
 
-            <LogoWall />
+            
 
             {/* Quick Stats */}
             <div className="bg-gray-50 rounded-2xl p-8 mb-16">

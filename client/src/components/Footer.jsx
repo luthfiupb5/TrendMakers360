@@ -26,7 +26,7 @@ const Footer = () => {
               <img 
                 src={LogoImage}
                 alt="Trend Makers Logo" 
-                className="mr-4"
+                className="w-auto h-230 mr-4"
               />
               </div>
               <p className="text-gray-300 mb-6 max-w-md">
@@ -57,11 +57,11 @@ const Footer = () => {
             <div>
               <h4 className="text-lg font-semibold mb-6">Services</h4>
               <ul className="space-y-3 text-gray-300 mb-8">
-                <li><Link to="/services/social-media-management" className="hover:text-white transition-colors">Social Media</Link></li>
-                <li><Link to="/services/creative-design" className="hover:text-white transition-colors">Creative Design</Link></li>
-                <li><Link to="/services/seo-for-colleges" className="hover:text-white transition-colors">SEO</Link></li>
-                <li><Link to="/services/performance-marketing" className="hover:text-white transition-colors">Paid Ads</Link></li>
-                <li><Link to="/services/branding-strategy" className="hover:text-white transition-colors">Branding</Link></li>
+                <li><Link to="/services/social-media-management" className="hover:text-white transition-colors">Digital Growth Solutions</Link></li>
+                <li><Link to="/services/creative-design" className="hover:text-white transition-colors">Creative Design Studio</Link></li>
+                <li><Link to="/services/seo-for-colleges" className="hover:text-white transition-colors">Skill Development Hub</Link></li>
+                <li><Link to="/services/performance-marketing" className="hover:text-white transition-colors">Competitive Edge Programs</Link></li>
+                <li><Link to="/services/branding-strategy" className="hover:text-white transition-colors">Event Excellence</Link></li>
               </ul>
               
               {/* Newsletter Signup */}

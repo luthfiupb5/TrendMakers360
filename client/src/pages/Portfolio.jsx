@@ -158,7 +158,7 @@ const Portfolio = () => {
                 Our <span className="gradient-text">Portfolio</span>
               </h1>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                Scroll-stopping creatives that drive enrollment and engagement. Explore our work across different colleges and campaign types.
+                Scroll-stopping creatives that drive enrollment and engagement. Explore our work across different institutes and campaign types.
               </p>
             </div>
 
@@ -244,7 +244,7 @@ const Portfolio = () => {
                 Ready to Create Stunning Visuals?
               </h2>
               <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
-                Let's collaborate to create eye-catching designs that make your college stand out and drive real engagement.
+                Let's collaborate to create eye-catching designs that make your institute stand out and drive real engagement.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a

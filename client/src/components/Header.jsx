@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import MobileNav from './MobileNav';
+import BlueLogo from '../../assets/logo.png'
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -27,11 +28,11 @@ const Header = () => {
       name: 'Services', 
       path: '/services',
       submenu: [
-        { name: 'Social Media Management', path: '/services/social-media-management' },
-        { name: 'Creative Design', path: '/services/creative-design' },
-        { name: 'SEO for Colleges', path: '/services/seo-for-colleges' },
-        { name: 'Performance Marketing', path: '/services/performance-marketing' },
-        { name: 'Branding Strategy', path: '/services/branding-strategy' }
+        { name: 'Trends Digital Growth Solutions', path: '/services/social-media-management' },
+        { name: 'Trends Creative Design Studio', path: '/services/creative-design' },
+        { name: 'Trends Skill Development Hub', path: '/services/seo-for-colleges' },
+        { name: 'Trends Competitive Edge Programs', path: '/services/performance-marketing' },
+        { name: 'Trends Event Excellence', path: '/services/branding-strategy' }
       ]
     },
     { name: 'Portfolio', path: '/portfolio' },
@@ -58,7 +59,7 @@ const Header = () => {
             <div className="flex-shrink-0">
               <Link to="/" className="block">
                 <img 
-                  src="/public/assets/img/logo.png" 
+                  src={BlueLogo}
                   alt="TREND MAKERS 360 logo"                   
                   className="h-12 w-auto"
                   onError={(e) => {
@@ -122,12 +123,12 @@ const Header = () => {
             
             {/* Desktop CTAs */}
             <div className="hidden md:flex items-center space-x-4">
-              <Link
+              {/*<Link
                 to="#"
                 className="px-6 py-2 bg-brand-gradient text-white rounded-xl font-medium hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
               >
                 Book Strategy Call
-              </Link>
+              </Link> */}
               <a
                 href="https://wa.me/+918778901627"
                 className="px-6 py-2 border border-brand-blue text-brand-blue rounded-xl font-medium hover:bg-brand-blue hover:text-white transition-all duration-300"

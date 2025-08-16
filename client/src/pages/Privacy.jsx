@@ -194,9 +194,9 @@ const Privacy = () => {
                 </p>
                 <div className="bg-gray-50 rounded-lg p-6">
                   <p className="text-gray-700 mb-2"><strong>TREND MAKERS 360</strong></p>
-                  <p className="text-gray-700 mb-2">Email: <a href="mailto:privacy@trendmakers360.in" className="text-brand-blue hover:text-brand-cyan">privacy@trendmakers360.in</a></p>
-                  <p className="text-gray-700 mb-2">Phone: <a href="tel:+91XXXXXXXXXX" className="text-brand-blue hover:text-brand-cyan">+91-XXXXXXXXXX</a></p>
-                  <p className="text-gray-700">Address: 123 Anna Salai, Chennai, Tamil Nadu 600002, India</p>
+                  <p className="text-gray-700 mb-2">Email: <a href="mailto:hello@trendmakers360.in" className="text-brand-blue hover:text-brand-cyan">hello@trendmakers360.in</a></p>
+                  <p className="text-gray-700 mb-2">Phone: <a href="tel:+918778901627" className="text-brand-blue hover:text-brand-cyan">+91-8778901627</a></p>
+                  <p className="text-gray-700">Address: Park rd, irinjalakkuda, Thrissur, Kerala, India</p>
                 </div>
               </section>
 

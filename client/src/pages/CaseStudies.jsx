@@ -15,8 +15,8 @@ const CaseStudies = () => {
   const caseStudies = [
     {
       id: 1,
-      title: 'XYZ College (Kerala) — 5× Instagram Engagement in 60 Days',
-      college: 'XYZ College',
+      title: 'SAFI Institute (Kerala) — 5× Instagram Engagement in 60 Days',
+      college: 'Safi Institute',
       location: 'Kerala',
       challenge: 'Low social media engagement and poor brand visibility during admission season',
       result: '500% increase in Instagram engagement, 300% more inquiries',
@@ -33,7 +33,7 @@ const CaseStudies = () => {
     },
     {
       id: 2,
-      title: 'Chennai Engineering College — From Zero to #1 Local Ranking',
+      title: 'Dhaanish Chennai (Tamil Nadu) — From Zero to #1 Local Ranking',
       college: 'Chennai Engineering College',
       location: 'Tamil Nadu',
       challenge: 'Poor search visibility for engineering programs in Chennai',
@@ -51,9 +51,9 @@ const CaseStudies = () => {
     },
     {
       id: 3,
-      title: 'Hyderabad Business School — 400% ROI from Facebook Ads',
-      college: 'Hyderabad Business School',
-      location: 'Andhra Pradesh',
+      title: 'The White International School — 400% ROI from Facebook Ads',
+      college: 'The White International School',
+      location: 'Kerala',
       challenge: 'High cost per lead and low conversion rates from paid campaigns',
       result: '400% improvement in ROAS, 60% reduction in cost per lead',
       timeline: '3 Months',
@@ -89,7 +89,7 @@ const CaseStudies = () => {
                 Case <span className="gradient-text">Studies</span>
               </h1>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                Real wins: more engagement, more leads, stronger admissions seasons. See how we've helped colleges across South India achieve remarkable results.
+                Real wins: more engagement, more leads, stronger admissions seasons. See how we've helped institutes across South India achieve remarkable results.
               </p>
             </div>
 

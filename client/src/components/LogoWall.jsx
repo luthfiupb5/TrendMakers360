@@ -2,11 +2,11 @@ import React from 'react';
 
 const LogoWall = () => {
   const clients = [
-    { name: 'Anna College', initials: 'AC' },
-    { name: 'Cochin Tech Institute', initials: 'CTI' },
-    { name: 'Hyderabad Business School', initials: 'HBS' },
-    { name: 'Chennai Engineering College', initials: 'CEC' },
-    { name: 'Kerala Institute of Technology', initials: 'KIT' },
+    { name: 'Safi Instutute', initials: 'AC' },
+    { name: 'NAM College', initials: 'CTI' },
+    { name: 'KMEA Engineering College', initials: 'HBS' },
+    { name: 'Dhaanish Chennai', initials: 'CEC' },
+    { name: 'The White School International', initials: 'KIT' },
     { name: 'Andhra University', initials: 'AU' }
   ];
 

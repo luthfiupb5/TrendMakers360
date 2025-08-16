@@ -9,27 +9,27 @@ const XYZCollegeKerala = () => {
   const breadcrumbItems = [
     { name: 'Home', url: '/' },
     { name: 'Case Studies', url: '/case-studies' },
-    { name: 'XYZ College', url: '/case-studies/xyz-college-kerala' }
+    { name: 'SAFI Institute', url: '/case-studies/SAFI_Institute' }
   ];
 
   const jsonLd = [
     breadcrumbSchema(breadcrumbItems),
     articleSchema({
-      headline: '5× Instagram Engagement in 60 Days - XYZ College Kerala Case Study',
-      description: 'Challenge, strategy, execution, and results of our social growth sprint for XYZ College.',
+      headline: '5× Instagram Engagement in 60 Days - SAFI Institute (Kerala) - Case Study',
+      description: 'Challenge, strategy, execution, and results of our social growth sprint for SAFI Institute.',
       image: '/og/og-default.jpg',
       datePublished: '2024-01-10',
       author: 'TREND MAKERS 360',
-      url: '/case-studies/xyz-college-kerala'
+      url: '/case-studies/SAFI_Institute'
     })
   ];
 
   return (
     <>
       <SEO
-        title="Case Study: XYZ College (Kerala) — 5× Instagram Engagement in 60 Days"
-        description="Challenge, strategy, execution, and results of our social growth sprint for XYZ College."
-        path="/case-studies/xyz-college-kerala"
+        title="Case Study: SAFI Institute (Kerala) — 5× Instagram Engagement in 60 Days"
+        description="Challenge, strategy, execution, and results of our social growth sprint for SAFI Institute."
+        path="/case-studies/SAFI_Institute"
         jsonLd={jsonLd}
         article={true}
       />
@@ -48,7 +48,7 @@ const XYZCollegeKerala = () => {
                 <span className="ml-3 text-gray-500 text-sm">60 Days</span>
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-brand-text mb-6">
-                XYZ College (Kerala) — <span className="gradient-text">5× Instagram Engagement</span> in 60 Days
+                SAFI Institute (Kerala) — <span className="gradient-text">5× Instagram Engagement</span> in 60 Days
               </h1>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto">
                 How we transformed a struggling social media presence into a thriving community that drives real enrollment inquiries.
@@ -83,7 +83,7 @@ const XYZCollegeKerala = () => {
               <div className="grid md:grid-cols-2 gap-8 items-center">
                 <div>
                   <p className="text-gray-600 mb-4">
-                    XYZ College came to us in early 2024 with a struggling social media presence. Despite being a well-established institution in Kerala, their digital footprint was minimal and failing to attract prospective students.
+                    SAAFI Institute came to us in early 2024 with a struggling social media presence. Despite being a well-established institution in Kerala, their digital footprint was minimal and failing to attract prospective students.
                   </p>
                   <div className="bg-red-50 border-l-4 border-red-400 p-4 mb-4">
                     <h3 className="font-semibold text-red-800 mb-2">Key Problems Identified:</h3>
@@ -286,7 +286,7 @@ const XYZCollegeKerala = () => {
                   </div>
                   <div>
                     <div className="font-semibold text-brand-text text-lg">Dr. Arjun Chakraborty</div>
-                    <div className="text-gray-600">Dean of Admissions, XYZ College</div>
+                    <div className="text-gray-600">Dean of Admissions, SAFI Institute</div>
                     <div className="text-sm text-gray-500">Kerala, India</div>
                   </div>
                 </div>
@@ -344,7 +344,7 @@ const XYZCollegeKerala = () => {
                 Ready for Similar Results?
               </h2>
               <p className="text-xl text-gray-600 mb-8">
-                Let's discuss how we can transform your college's social media presence and drive real enrollment results.
+                Let's discuss how we can transform your Institute's social media presence and drive real enrollment results.
               </p>
               <CTAButtons className="justify-center" />
               

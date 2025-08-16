@@ -18,7 +18,7 @@ const CTAButtons = ({
       </Link>
       <a
         href={secondaryHref}
-        className="px-8 py-4 border-2 border-brand-blue text-brand-blue rounded-xl font-semibold hover:bg-brand-blue hover:text-white transition-all duration-300 text-center"
+        className="px-8 py-4 bg-white border-2  border-brand-blue text-brand-blue rounded-xl font-semibold hover:bg-brand-blue hover:text-white transition-all duration-300 text-center"
         target="_blank"
         rel="noopener noreferrer"
       >
