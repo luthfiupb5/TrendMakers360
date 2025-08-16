@@ -22,7 +22,7 @@ const Footer = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
             {/* Company Info */}
             <div className="lg:col-span-2">
-              <div className="flex items-center mb-6">
+              <div className="flex items-center mb-8">
               <img 
                 src={LogoImage}
                 alt="Trend Makers Logo" 
